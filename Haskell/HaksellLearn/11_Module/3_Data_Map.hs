@@ -1,31 +1,31 @@
 
 {------------------ Data.Map ------------------}
 
--- ±ØÐëÏÈÐ´ÏÂÃæÕâÒ»ÐÐ
+-- å¿…é¡»å…ˆå†™ä¸‹é¢è¿™ä¸€è¡Œ
 import qualified Data.Map as M
 
 {-
 fromList & empty & singleton
-    fromList ¶þÔª×éÁÐ±í ×ª Map
+    fromList äºŒå…ƒç»„åˆ—è¡¨ è½¬ Map
     M.fromList [("c",1),("b",2),("a",3),("a",4)]
         -> fromList [("a",4),("b",2),("c",1)]
-    empty Ïàµ±ÓÚ fromList []
-    singleton Ïàµ±Óë fromList [(a,b)]
+    empty ç›¸å½“äºŽ fromList []
+    singleton ç›¸å½“ä¸Ž fromList [(a,b)]
 
 toList
-    fromList Map ×ª ¶þÔª×éÁÐ±í
+    fromList Map è½¬ äºŒå…ƒç»„åˆ—è¡¨
     M.toList $ M.fromList [("a",4),("b",2),("c",1)]
         -> fromList [("a",4),("b",2),("c",1)]
 
 insert
-    insert ²åÈëÒ»¸öÐÂµÄ¶þÔª×é
+    insert æ’å…¥ä¸€ä¸ªæ–°çš„äºŒå…ƒç»„
     M.insert "d" 0 $ M.fromList [("a",4),("b",2),("c",1)]
                     -> fromList [("a",4),("b",2),("c",1),("d",0)]
 
 
 
 lookup
-    lookup ²éÑ¯xµÄ¶ÔÓ¦Öµ
+    lookup æŸ¥è¯¢xçš„å¯¹åº”å€¼
     M.lookup "a" $ M.fromList [("a",1),("b",2),("c",3)]
         -> Just 1
     M.lookup "d" $ M.fromList [("a",1),("b",2),("c",3)]

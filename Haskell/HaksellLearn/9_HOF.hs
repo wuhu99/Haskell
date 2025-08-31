@@ -1,7 +1,7 @@
 
-{----- Higher order functions ¸ß½×º¯Êı -----}
+{----- Higher order functions é«˜é˜¶å‡½æ•° -----}
 
--- ²¿·ÖÓ¦ÓÃµÄº¯ÊıÁ·Ï°
+-- éƒ¨åˆ†åº”ç”¨çš„å‡½æ•°ç»ƒä¹ 
 
 product' :: (Num a) => a -> a -> a -> a
 product' x y z = x*y*z
@@ -13,25 +13,25 @@ with23 :: (Num a) => a -> a
 with23 = product' 2 3
 
 
--- ³ı·¨²¿·ÖÓ¦ÓÃÁ·Ï°
+-- é™¤æ³•éƒ¨åˆ†åº”ç”¨ç»ƒä¹ 
 
 divbyten :: (Fractional a) => a -> a
-divbyten = (/10) -- ¿É¼òĞ´
+divbyten = (/10) -- å¯ç®€å†™
 
 
--- ´óĞ´×ÖÄ¸ÅĞ¶Ï
+-- å¤§å†™å­—æ¯åˆ¤æ–­
 
 isupper :: Char -> Bool
-isupper = (`elem` ['A'..'Z']) -- ¿É¼òĞ´
+isupper = (`elem` ['A'..'Z']) -- å¯ç®€å†™
 
 
--- Ë«±¶²Ù×÷
+-- åŒå€æ“ä½œ
 
 apllytwice :: (a -> a) -> a -> a
 apllytwice f x = f (f x)
 
 
--- ÖØĞ´ zipWith º¯ÊıÁ·Ï°
+-- é‡å†™ zipWith å‡½æ•°ç»ƒä¹ 
 
 zipWith' :: (a -> b -> c) -> [a] -> [b] -> [c]
 zipWith' _ [] _ = []
@@ -39,7 +39,7 @@ zipWith' _ _ [] = []
 zipWith' f (x:xs) (y:ys) = f x y : zipWith' f xs ys
 
 
--- ÖØĞ´ flip º¯ÊıÁ·Ï°
+-- é‡å†™ flip å‡½æ•°ç»ƒä¹ 
 
 flip' :: (a -> b -> c) -> (b -> a -> c)
 flip' g x y = g y x

@@ -1,44 +1,44 @@
 
 {------------------ Data.Set ------------------}
 
--- ±ØÐëÏÈÐ´ÏÂÃæÕâÒ»ÐÐ
+-- å¿…é¡»å…ˆå†™ä¸‹é¢è¿™ä¸€è¡Œ
 import qualified Data.Set as S
 
 {-
 fromList
-    fromList ÁÐ±í ×ª Set
+    fromList åˆ—è¡¨ è½¬ Set
     S.fromList "quick brown fox jumps over the lazy dog"
         -> fromList " abcdefghijklmnopqrstuvwxyz"
 
 intersection & difference & union
-    intersection Çó½»¼¯
+    intersection æ±‚äº¤é›†
     S.intersection (S.fromList [1,2,3,4,5]) (S.fromList [3,4,5,6,7])
                    -> fromList [3,4,5]
-    difference Çó²î¼¯
+    difference æ±‚å·®é›†
     S.difference (S.fromList [1,2,3,4,5]) (S.fromList [3,4,5,6,7])
                  -> fromList [1,2]
-    union Çó²¢¼¯
+    union æ±‚å¹¶é›†
     S.union (S.fromList [1,2,3,4,5]) (S.fromList [3,4,5,6,7])
             -> fromList [1,2,3,4,5,6,7]
 
 insert
-    insert ²åÈëÒ»¸öÊý
+    insert æ’å…¥ä¸€ä¸ªæ•°
     S.insert 6 $ S.fromList [1,2,3,4,5]
                 -> fromList [1,2,3,4,5,6]
 
 delete
-    delete É¾³ýÒ»¸öÊý
+    delete åˆ é™¤ä¸€ä¸ªæ•°
     S.delete 5 $ S.fromList [1,2,3,4,5]
                 -> fromList [1,2,3,4]
 
 
 size
-    size Çó¼¯ºÏ³¤¶È
+    size æ±‚é›†åˆé•¿åº¦
     S.size $ S.fromList [1,2,3,4,5]
         -> 5
 
 isSubsetOf
-    isSubsetOf ÊÇ·ñ°üº¬
+    isSubsetOf æ˜¯å¦åŒ…å«
     S.isSubsetOf (S.fromList [1,2,3,4,5]) (S.fromList [3,4,5,6,7])
         -> False
 -}

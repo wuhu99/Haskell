@@ -1,20 +1,20 @@
 
-{-------------- where ¹Ø¼ü×Ö --------------}
+{-------------- where å…³é”®å­— --------------}
 
--- BMI Á·Ï°ÓÅ»¯°æ
+-- BMI ç»ƒä¹ ä¼˜åŒ–ç‰ˆ
 
 bmiplus :: (RealFloat a) => a -> a -> String
 bmiplus weight height
-    | x < 18.5  = "Underweight" -- ½ÏÊÝ
-    | x < 24.0  = "Normal" -- Õý³£
-    | x < 28.0  = "Slightly overweight" -- ½ÏÅÖ
-    | x < 30.0  = "Obesity" -- ·ÊÅÖ 
-    | x < 40.0  = "Severe obesity" -- ÖØ¶È·ÊÅÖ
-    | otherwise = "Extremely severe obesity" -- ¼«ÖØ¶È·ÊÅÖ
+    | x < 18.5  = "Underweight" -- è¾ƒç˜¦
+    | x < 24.0  = "Normal" -- æ­£å¸¸
+    | x < 28.0  = "Slightly overweight" -- è¾ƒèƒ–
+    | x < 30.0  = "Obesity" -- è‚¥èƒ– 
+    | x < 40.0  = "Severe obesity" -- é‡åº¦è‚¥èƒ–
+    | otherwise = "Extremely severe obesity" -- æžé‡åº¦è‚¥èƒ–
     where x = weight/height^2
 
 
--- ¼ÆËã¶à¸öÈËµÄ BMI Á·Ï°
+-- è®¡ç®—å¤šä¸ªäººçš„ BMI ç»ƒä¹ 
 
 bmiapp :: (RealFloat a) => [(a,a)] -> [a]
 bmiapp x = [bmi w h | (w,h) <- x]

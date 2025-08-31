@@ -1,19 +1,19 @@
 
-{-------------- Pipe ¹ÜµÀÅÐ¶Ï --------------}
+{-------------- Pipe ç®¡é“åˆ¤æ–­ --------------}
 
--- BMI Á·Ï°
+-- BMI ç»ƒä¹ 
 
 bmi :: (RealFloat a) => a -> a -> String
 bmi weight height
-    | weight/height^2 < 18.5 = "Underweight" -- ½ÏÊÝ
-    | weight/height^2 < 24.0 = "Normal" -- Õý³£
-    | weight/height^2 < 28.0 = "Slightly overweight" -- ½ÏÅÖ
-    | weight/height^2 < 30.0 = "Obesity" -- ·ÊÅÖ 
-    | weight/height^2 < 40.0 = "Severe obesity" -- ÖØ¶È·ÊÅÖ
-    | otherwise              = "Extremely severe obesity" -- ¼«ÖØ¶È·ÊÅÖ
+    | weight/height^2 < 18.5 = "Underweight" -- è¾ƒç˜¦
+    | weight/height^2 < 24.0 = "Normal" -- æ­£å¸¸
+    | weight/height^2 < 28.0 = "Slightly overweight" -- è¾ƒèƒ–
+    | weight/height^2 < 30.0 = "Obesity" -- è‚¥èƒ– 
+    | weight/height^2 < 40.0 = "Severe obesity" -- é‡åº¦è‚¥èƒ–
+    | otherwise              = "Extremely severe obesity" -- æžé‡åº¦è‚¥èƒ–
 
 
--- ÖØÐ´ min Á·Ï°
+-- é‡å†™ min ç»ƒä¹ 
 
 min' :: (Ord a) => a -> a -> a
 min' a b
@@ -21,7 +21,7 @@ min' a b
     | otherwise = b
 
 
--- ÖØÐ´ compare Á·Ï°
+-- é‡å†™ compare ç»ƒä¹ 
 
 mycompare :: (Ord a) => a -> a -> Ordering
 a `mycompare` b

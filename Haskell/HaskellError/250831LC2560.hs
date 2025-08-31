@@ -1,5 +1,5 @@
 
--- LC2560 ´ò¼Ò½ÙÉá IV
+-- LC2560 æ‰“å®¶åŠ«èˆ IV
 
 len :: (Integral a,Ord a) => [a] -> a
 len [] = 0

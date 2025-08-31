@@ -1,30 +1,30 @@
 
 {------------------ Data.Char ------------------}
 
--- ±ØÐëÏÈÐ´ÏÂÃæÕâÒ»ÐÐ
+-- å¿…é¡»å…ˆå†™ä¸‹é¢è¿™ä¸€è¡Œ
 import Data.Char
 
 {-
 generalCategory
-    generalCategory ÅÐ¶Ï×Ö·ûÀàÐÍ
+    generalCategory åˆ¤æ–­å­—ç¬¦ç±»åž‹
     generalCategory 'a'
         -> LowercaseLetter
-    ¾ßÌå¼û :i GeneralCategory
+    å…·ä½“è§ :i GeneralCategory
 
 
 ord
-    ord ×ÖÄ¸×ªÊý×Ö (ASCIIÂë)
+    ord å­—æ¯è½¬æ•°å­— (ASCIIç )
     ord 'd'
         -> 100
 
 chr
-    chr Êý×Ö (ASCIIÂë) ×ª×ÖÄ¸
+    chr æ•°å­— (ASCIIç ) è½¬å­—æ¯
     chr 100
         -> 'd'
 -}
 
 
--- ¿­ÈöÃÜÂëÁ·Ï°
+-- å‡¯æ’’å¯†ç ç»ƒä¹ 
 
 encode :: Int -> String -> String
 encode shift str = 

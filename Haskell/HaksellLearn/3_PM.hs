@@ -1,7 +1,7 @@
 
-{------- Pattern matching Ä£Ê½Æ¥Åä -------}
+{------- Pattern matching æ¨¡å¼åŒ¹é… -------}
 
--- ÆÕÍ¨Á·Ï°
+-- æ™®é€šç»ƒä¹ 
 
 day :: (Integral a) => a -> String
 day 1 = "Monday"
@@ -14,20 +14,20 @@ day 7 = "Sunday"
 day a = "Error"
 
 
--- µÝ¹éÁ·Ï°
+-- é€’å½’ç»ƒä¹ 
 
 fac :: (Integral a) => a -> a
 fac 1 = 1
 fac a = a*fac(a-1)
 
 
--- Ôª×éÆ¥ÅäÁ·Ï°
+-- å…ƒç»„åŒ¹é…ç»ƒä¹ 
 
 mi :: (Num a) => (a,a) -> (a,a) -> (a,a)
 mi (x1,y1) (x2,y2) = (x1-x2,y1-y2) 
 
 
--- ÈýÔª×éÀ©Õ¹
+-- ä¸‰å…ƒç»„æ‰©å±•
 
 first :: (a,a,a) -> a
 first (a,b,c) = a
@@ -39,7 +39,7 @@ third :: (a,a,a) -> a
 third (a,b,c) = c
 
 
--- Êä³öÇ° 3 ¸öÔªËØ_
+-- è¾“å‡ºå‰ 3 ä¸ªå…ƒç´ _
 
 say :: (Show a) => [a] -> String
 say [] = "Empty List"
@@ -49,14 +49,14 @@ say [x,y,z] = "Three elements: " ++ show x ++ ", " ++ show y ++ " and " ++ show 
 say (x:y:z:_) = "First three elements: " ++ show x ++ ", " ++ show y ++ " and " ++ show z
 
 
--- ÖØÐ´ head º¯Êý
+-- é‡å†™ head å‡½æ•°
 
 head' :: [a] -> a
 head' [] = error "Empty List"
 head' (x:_) = x
 
 
--- ÖØÐ´ length º¯Êý
+-- é‡å†™ length å‡½æ•°
 
 len :: (Integral b) => [a] -> b
 len [] = 0

@@ -1,7 +1,7 @@
 
-{--------------- Recursion µÝ¹é ---------------}
+{--------------- Recursion é€’å½’ ---------------}
 
--- ì³²¨ÄÇÆõÊýÁÐÁ·Ï°
+-- æ–æ³¢é‚£å¥‘æ•°åˆ—ç»ƒä¹ 
 
 fi :: Integer -> Integer
 fi 0 = 0;
@@ -9,7 +9,7 @@ fi 1 = 1;
 fi n = fi(n-1)+fi(n-2)
 
 
--- ÇóÁÐ±í×îÐ¡ÖµÁ·Ï°
+-- æ±‚åˆ—è¡¨æœ€å°å€¼ç»ƒä¹ 
 
 getmin :: (Ord a) => [a] -> a
 getmin [] = error "Empty List"
@@ -20,7 +20,7 @@ getmin (x:s)
     where maxtail = getmin s
 
 
--- ÖØÐ´ replicate º¯ÊýÁ·Ï°
+-- é‡å†™ replicate å‡½æ•°ç»ƒä¹ 
 
 replicate' :: (Integral a) => a -> b -> [b]
 replicate' n x
@@ -28,7 +28,7 @@ replicate' n x
     | otherwise = x : replicate' (n-1) x
 
 
--- ÖØÐ´ take º¯ÊýÁ·Ï°
+-- é‡å†™ take å‡½æ•°ç»ƒä¹ 
 
 take' :: (Integral a) => a -> [b] -> [b]
 take' n _
@@ -37,14 +37,14 @@ take' _ []    = []
 take' n (x:s) = x : take' (n-1) s
 
 
--- ÖØÐ´ reverse º¯ÊýÁ·Ï°
+-- é‡å†™ reverse å‡½æ•°ç»ƒä¹ 
 
 reverse' :: [a] -> [a]
 reverse' [] = [];
 reverse' (x:s) = reverse s ++ [x]
 
 
--- ÖØÐ´ zip º¯ÊýÁ·Ï°
+-- é‡å†™ zip å‡½æ•°ç»ƒä¹ 
 
 zip' :: [a] -> [b] -> [(a,b)]
 zip' _ [] = []
@@ -52,7 +52,7 @@ zip' [] _ = []
 zip' (x:xs) (y:ys) = (x,y) : zip' xs ys 
 
 
--- ÖØÐ´ elem º¯ÊýÁ·Ï°
+-- é‡å†™ elem å‡½æ•°ç»ƒä¹ 
 
 elem' :: (Eq a) => a -> [a] -> Bool
 elem' _ [] = False
@@ -61,7 +61,7 @@ elem' a (x:s)
     | otherwise = elem' a s
 
 
--- ¿ìËÙÅÅÐòÁ·Ï°
+-- å¿«é€ŸæŽ’åºç»ƒä¹ 
 
 sort :: (Ord a) => [a] -> [a]
 sort [] = []
@@ -73,14 +73,14 @@ sort (x:s) =
     in lt ++ eq ++ gt 
 
 
--- ÖØÐ´ map º¯ÊýÁ·Ï°
+-- é‡å†™ map å‡½æ•°ç»ƒä¹ 
 
 map' :: (a -> b) -> [a] -> [b]
 map' _ [] = []
 map' f (x:s) = f x : map' f s
 
 
--- ÖØÐ´ filter º¯ÊýÁ·Ï°
+-- é‡å†™ filter å‡½æ•°ç»ƒä¹ 
 
 filter' :: (a -> Bool) -> [a] -> [a]
 filter' _ [] = []
@@ -89,7 +89,7 @@ filter' p (x:s)
     | otherwise = filter p s
 
 
--- ÑéÖ¤ ±ù±¢²ÂÏë Á·Ï°
+-- éªŒè¯ å†°é›¹çŒœæƒ³ ç»ƒä¹ 
 
 callatz :: (Integral a) => a -> [a]
 callatz 1 = [1]

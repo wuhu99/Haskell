@@ -1,10 +1,10 @@
-doubleX x=x*2 -- ¶¨ÒåÒ»¸öº¯Êý
+doubleX x=x*2 -- å®šä¹‰ä¸€ä¸ªå‡½æ•°
 
 gobig x=if x>=10 then x else x*2 
-gobig' x=(if x>=10 then x else x*2)+10  -- gotenº¯ÊýµÄ¸Ä½ø°æ
+gobig' x=(if x>=10 then x else x*2)+10  -- gotenå‡½æ•°çš„æ”¹è¿›ç‰ˆ
 
--- ÕâÊÇµ¥ÐÐ×¢ÊÍ
+-- è¿™æ˜¯å•è¡Œæ³¨é‡Š
 
 {-
-ÕâÊÇ¶àÐÐ×¢ÊÍ
+è¿™æ˜¯å¤šè¡Œæ³¨é‡Š
 -}

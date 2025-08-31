@@ -1,5 +1,5 @@
 
--- LC213 ´ò¼Ò½ÙÉá II
+-- LC213 æ‰“å®¶åŠ«èˆ II
 
 len :: (Integral a,Ord a) => [a] -> a
 len [] = 0
